@@ -1,0 +1,8 @@
+
+baseURL = 'https://lohith133.github.io/'
+locale = 'en-GB'
+title = 'Data Analytics & AI Portfolio'
+
+[params]
+  description = 'A portfolio documenting projects, practical learning and development in data analytics, artificial intelligence and marketing technology.'
+  author = 'Lohith'

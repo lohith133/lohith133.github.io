@@ -1,3 +1,20 @@
+
+
+---
+
+title: "Day 01 - My First Steps into SQL and Data Analytics"
+date: 2026-12-24
+draft: false
+description: "My first practical steps exploring e-commerce data using SQL and BigQuery."
+build:
+  list: always
+  render: always
+
+---
+
+
+
+
 PROJECT : NovaCart - E-commerce Marketing Intelligence System
 
 Learning area: SQL and Data Exploration
@@ -11,11 +28,11 @@ Google Analytics 4 public e-commerce sample dataset
 SQL
 
 Session Takeaway:
-SELECT — selecting the information I want to retrieve.
-COUNT(*) — counting the total number of records.
-DISTINCT — identifying unique values without modifying the original dataset.
-AS — assigning meaningful names to calculated columns.
-FROM — specifying the data source.
+SELECT - selecting the information I want to retrieve.
+COUNT(*) - counting the total number of records.
+DISTINCT - identifying unique values without modifying the original dataset.
+AS - assigning meaningful names to calculated columns.
+FROM - specifying the data source.
 
 What I understood :
 I learned that the number of records and the number of unique users are not necessarily the same.
